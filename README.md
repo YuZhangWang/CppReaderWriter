@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/71ReaderWriter` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppReaderWriter`](https://github.com/YuZhangWang/CppReaderWriter) |
-| 配套博客 | [读者写者问题](https://yuzhang.wang/project-cpp-reader-writer/) |
+| 配套博客 | [读者写者问题](https://yuzhang.wang/229-cpp-reader-writer/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[读者写者问题](https://yuzhang.wang/project-cpp-reader-writer/)
+- 博客文章：[读者写者问题](https://yuzhang.wang/229-cpp-reader-writer/)
 - GitHub 仓库：[CppReaderWriter](https://github.com/YuZhangWang/CppReaderWriter)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
